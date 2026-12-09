@@ -112,7 +112,7 @@ function draw() {
     obstaclesGroup.setLifetimeEach(-1);
     cloudsGroup.setLifetimeEach(-1);
     
-    if(mousePressedOver(restart)) {
+    if(mousePressedOver(restart) || keyWentDown("enter")) {
       reset();
     }
   }
@@ -184,6 +184,8 @@ function reset(){
   cloudsGroup.destroyEach();
   
   trex.changeAnimation("running",trex_running);
+  trex.y = 159;
+  trex.velocityY = 0;
   
  
   
